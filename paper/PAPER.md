@@ -93,9 +93,6 @@ the solver answers are not formalised. Section 4 states exactly what was checked
 The paper also does not decide whether PG(3,9) has a Cameron–Liebler line class with parameter 36
 or 37; Theorem F of [2] therefore stays conditional.
 
-This text is a candidate prepared for the author's approval; the hand check and the decision to
-publish are his.
-
 ## 2. Setup and statements
 
 Throughout, AG(3,9) is the affine space of dimension 3 over GF(9) = GF(3)[i]/(i²+1); it has 729
@@ -341,7 +338,7 @@ it was checked line by line and its two enumerations were recomputed, but it is 
 The encoding is checked by rebuilding and by an independent re-implementation, not by a proof that
 it is equisatisfiable with the definition; the totalizer gates are exhausted, but the clause
 families themselves are justified by the hand lemmas of Section 3. The Lean module covers
-arithmetic only. The author's hand check of this text is the remaining gate before publication.
+arithmetic only.
 
 ## 5. Prior art
 

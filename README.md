@@ -28,7 +28,7 @@ every hash OK.
 | `verification/proofs.sha256` | hashes and names of the 58 proof files (29 DRAT, 28.2 GB; 29 LRAT, 26.0 GB) kept on the build machine |
 | `lean/` | the Lean 4 tree at the pin, with `gate.sh`, the tamper battery and the generated axiom reports |
 | `blind/` | the blind restatement and the Lean comparison of Layer 13 |
-| `DEPOSIT_ZIP.sha256` | the hash of `PaperAG39-deposit.zip`, the pack as handed over, attached to the `v1.0.0` release |
+| `DEPOSIT_ZIP.sha256` | the hash of `PaperAG39-deposit.zip`, the pack as handed over, attached to the `v1.0.1` release |
 
 ## The computation
 
@@ -52,6 +52,6 @@ shipped CNFs with kissat at the pinned commit in about 8 CPU-hours.
 
 ## Publication
 
-Published as `v1.0.0` of this repository on the author's word. The Zenodo record and DOI are the
+Published as `v1.0.0` and `v1.0.1` of this repository on the author's word; `v1.0.1` removes the two sentences in the text that spoke of the author's approval. The Zenodo record and DOI are the
 author's. The paper is licensed CC BY 4.0 (`LICENSE-paper.md`); the code is Apache 2.0
 (`LICENSE-code.md`).
