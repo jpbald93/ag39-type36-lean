@@ -1,0 +1,14 @@
+name = "AG39"
+version = "0.1.0"
+defaultTargets = ["AG39"]
+
+[leanOptions]
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+path = "/home/jackagent/snevily_final/.lake/packages/mathlib"
+rev = "v4.25.0"
+
+[[lean_lib]]
+name = "AG39"

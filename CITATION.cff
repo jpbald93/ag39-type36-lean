@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you cite this deposit, please cite the paper."
+title: "There is no set of type (3,6) in AG(3,9): a computer-assisted proof with machine-checked certificates"
+authors:
+  - family-names: Bald
+    given-names: Josh
+    orcid: "https://orcid.org/0009-0002-1317-6489"
+date-released: 2026-12-11
+version: "1.0.0"
+repository-code: "https://github.com/jpbald93/ag39-type36-lean"
+license: CC-BY-4.0
+type: software
+abstract: >-
+  A certificate-based proof that AG(3,9) contains no set of type (3,6) with respect to lines, and
+  hence that AG(n,9), n >= 3, contains none: the reduction to 29 unsatisfiable propositional
+  problems with every DRAT and LRAT proof kept and checked by drat-trim and the formally verified
+  CakeML LPR checker, the CNF rebuild and the normal-form enumerations recomputed by independent
+  programs, a Lean 4 arithmetic core with its axiom gate and tamper battery, the prior-art gate, the
+  independent reviews and their triage, and the paper in the series' house format.
